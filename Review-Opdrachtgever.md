@@ -4,8 +4,7 @@
 
 ##Feedback van de opdrachtgever
 
-###De werkelijke bedoeling van de opdracht is niet perse een werkelijke accurate calculator maar meer om de ondernemer een goed idee te geven wat de footprint en handprint inhouden en hoe zijn/haar bedrijf het doet op het gebied van sustainability.
-### Het idee om de ondernemer te laten inloggen waarin zijn gegevens staan opgeslagen en waarin de ondernemer improvements kan zien was een goed idee.
+###De werkelijke bedoeling van de opdracht is niet perse een werkelijke accurate calculator maar meer om de ondernemer een goed idee te geven wat de footprint en handprint inhouden en hoe zijn/haar bedrijf het doet op het gebied van sustainability. Daarnaast was het idee om de ondernemer te kunnen laten inloggen waarin zijn gegevens staan opgeslagen en waarin de ondernemer improvements kan zien was een goed idee.
 
 
 
